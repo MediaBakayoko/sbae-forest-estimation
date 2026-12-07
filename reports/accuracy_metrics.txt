@@ -1,0 +1,19 @@
+Zone d'etude : Sud-Ouest Cote d'Ivoire (Tai-Soubre-Guiglo)
+Surface totale estimee : 1,922,934 ha
+Points d'echantillonnage valides : 1478
+
+Exactitude globale (ponderee) : 87.5%
+
+Exactitude utilisateur (fiabilite carte par classe) :
+Agriculture                    NaN
+Autre                        100.0
+Eau                          100.0
+Foret                         98.6
+Vegetation_non_forestiere      8.7
+
+Exactitude producteur (capacite a retrouver la reference) :
+Agriculture                   0.0
+Autre                        56.2
+Eau                          68.0
+Foret                        89.0
+Vegetation_non_forestiere    76.2
